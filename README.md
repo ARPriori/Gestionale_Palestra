@@ -1,4 +1,4 @@
-# 🏋️‍♂️ PalestraHub - Sistema Gestionale per Palestre
+# PalestraHub - Sistema Gestionale per Palestre
 
 Benvenuto nella repository ufficiale di **PalestraHub**, il sistema gestionale web progettato per ottimizzare l'organizzazione dei corsi, le iscrizioni e la vendita di abbonamenti per le palestre moderne.
 
@@ -7,26 +7,26 @@ Benvenuto nella repository ufficiale di **PalestraHub**, il sistema gestionale w
 ## 👥 Il Team di Sviluppo
 
 Il progetto è coordinato e sviluppato da un team di 5 specialisti:
-*   📊 **Project Manager**: Gestione scadenze, Gantt e coordinamento.
-*   💻 **Backend Developer**: Logica applicativa, API e gestione Database.
-*   🎨 **Frontend Developer**: Interfaccia utente, responsive design e UX.
-*   🔧 **Tester**: Test funzionali, bug reporting e qualità del codice.
-*   🔗 **DevOps & Maintainer**: Gestione CI/CD, branching strategy e repository GitHub.
+*   **Diego Sozio - Project Manager**: Gestione scadenze, Gantt e coordinamento.
+*   **Simone Giannotti - Backend Developer**: Logica applicativa, API e gestione Database.
+*   **Asia Priori - Frontend Developer**: Interfaccia utente, responsive design e UX.
+*   **Jacopo Candela - Tester**: Test funzionali, bug reporting e qualità del codice.
+*   **Andrea Pertichini - DevOps & Maintainer**: Gestione CI/CD, branching strategy e repository GitHub.
 
 ---
 
 ## 🎯 Funzionalità Principali
 
 ### Moduli Standard:
-*   🔐 **Autenticazione**: Registrazione utenti e login nell'area personale.
-*   👥 **Gestione Clienti**: Anagrafica e pannello di controllo utente.
-*   💳 **Abbonamenti**: Acquisto formule settimanali/mensili/annuali con calcolo automatico della scadenza e sistema di notifiche push/email.
-*   📅 **Prenotazione Corsi**: Prenotazione lezioni in tempo reale con tetto massimo di 15 partecipanti.
-*   🛠 **Pannello Admin**: Dashboard per gli amministratori per inserire, modificare o eliminare corsi e lezioni.
+*   **Autenticazione**: Registrazione utenti e login nell'area personale.
+*   **Gestione Clienti**: Anagrafica e pannello di controllo utente.
+*   **Abbonamenti**: Acquisto formule settimanali/mensili/annuali con calcolo automatico della scadenza e sistema di notifiche push/email.
+*   **Prenotazione Corsi**: Prenotazione lezioni in tempo reale con tetto massimo di 15 partecipanti.
+*   **Pannello Admin**: Dashboard per gli amministratori per inserire, modificare o eliminare corsi e lezioni.
 
 ### ✨ Funzionalità Innovative Proposte:
-1.  📊 **Fitness Tracker Integrato**: Monitoraggio dei progressi fisici (peso, massimali, obiettivi) direttamente dal profilo utente.
-2.  📱 **Badge Virtuale QR Code**: Generazione di un codice QR univoco nell'app del cliente per l'accesso rapido tramite tornello all'ingresso della palestra.
+1. **Fitness Tracker Integrato**: Monitoraggio dei progressi fisici (peso, massimali, obiettivi) direttamente dal profilo utente.
+2. **Online Shop Merchandise**: Negozio virtuale integrato nell'area personale per acquistare l'abbigliamento e gli accessori ufficiali della palestra (borracce, asciugamani, t-shirt).
 
 ---
 
@@ -36,7 +36,7 @@ Per garantire la massima efficienza e trasparenza, il flusso di lavoro segue la 
 
 ### 📋 Trello Board & Flusso Kanban
 La bacheca di progetto è suddivisa nelle 5 fasi standard del ciclo di vita del software:
-`Backlog` ➡️ `Da Fare (To Do)` ➡️ `In Corso (In Progress)` ➡️ `Testing` ➡️ `Completato (Done)`
+`Backlog` -> `Da Fare (To Do)` -> `In Corso (In Progress)` -> `Testing` -> `Completato (Done)`
 
 ### ⏳ Diagramma di Gantt (PowerUp)
 La pianificazione temporale prevede una gestione rigorosa di attività parallele e propedeutiche:
